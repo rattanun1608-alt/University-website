@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registrar System - Modern UI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <header class="bg-blue-600 text-white shadow">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-xl font-bold">Registrar System</h1>
+      <nav class="space-x-6">
+        <a href="#" class="hover:underline">หน้าหลัก</a>
+        <a href="#" class="hover:underline">ลงทะเบียน</a>
+        <a href="#" class="hover:underline">ตารางเรียน</a>
+        <a href="#" class="hover:underline">ผลการเรียน</a>
+        <a href="#" class="hover:underline">ติดต่อ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-white py-12">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-4">ระบบทะเบียนนักศึกษา (เวอร์ชันใหม่)</h2>
+      <p class="text-gray-600 mb-6">ใช้งานง่าย เร็ว รองรับมือถือ และออกแบบให้ทันสมัย</p>
+      <button class="bg-blue-600 text-white px-6 py-3 rounded-xl shadow hover:bg-blue-700">เข้าสู่ระบบ</button>
+    </div>
+  </section>
+
+  <!-- Cards Section -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-2xl shadow">
+        <h3 class="font-semibold text-lg mb-2">ลงทะเบียนเรียน</h3>
+        <p class="text-gray-500">เพิ่ม/ถอนรายวิชาได้ง่าย</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow">
+        <h3 class="font-semibold text-lg mb-2">ตรวจสอบตารางเรียน</h3>
+        <p class="text-gray-500">ดูตารางเรียนแบบเรียลไทม์</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow">
+        <h3 class="font-semibold text-lg mb-2">ผลการเรียน</h3>
+        <p class="text-gray-500">ดูเกรดและ GPA ได้ทันที</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-6 text-center">
+    <p>© 2026 Registrar System - Redesign</p>
+  </footer>
+
+</body>
+</html>
